@@ -1,14 +1,14 @@
 {
   "site": "https://policy.gformance.com",
-  "generatedAt": "2026-10-06T16:35:08.748039Z",
+  "generatedAt": "2026-12-22T09:38:17.395433Z",
   "documents": {
     "terms": {
       "kind": "agreement",
-      "title": "GFORMANCE 서비스 이용약관",
+      "title": "Gformance 서비스 이용약관",
       "path": "/terms/",
       "required": true,
       "reconsentOnChange": true,
-      "current": "0.6",
+      "current": "0.8",
       "currentStatus": "draft",
       "upcoming": null,
       "versions": [
@@ -89,6 +89,19 @@
           "sha256": "fab5ed8f05a51d70681306ca9984b73ed9295cd929bf0e386cc895d93741e90a",
           "json": "/terms/0.6.json",
           "page": "/terms/0.6/"
+        },
+        {
+          "version": "0.8",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "AI에 맡기는 범위와 AI 주문 권한(기본 꺼짐), 자동 실행 대화의 책임을 정함(제15조). 약관이 바뀌면 다시 동의를 받음(제3조). 가상자산 거래소·데이터 제공자 API 포함(제2조, 제5조). 원격 접속은 본인만(제16조). 구독 요금을 올릴 때 동의를 받음(제20조). 버그 제보는 비밀글로 등록(제26조)"
+          ],
+          "sha256": "47dac1ab2e618fcb46c721f972e92f8ae0ea7f80ceccc2e863caf82a218ae96e",
+          "json": "/terms/0.8.json",
+          "page": "/terms/0.8/"
         }
       ]
     },
@@ -97,7 +110,7 @@
       "title": "개인정보처리방침",
       "path": "/privacy/",
       "consentRequired": false,
-      "current": "0.4",
+      "current": "0.6",
       "currentStatus": "draft",
       "upcoming": null,
       "versions": [
@@ -152,6 +165,19 @@
           "sha256": "4ea1b1124a4de2974cb4d384771363aa1def29e0be552bd6be47684fe6e3e58f",
           "json": "/privacy/0.4.json",
           "page": "/privacy/0.4/"
+        },
+        {
+          "version": "0.6",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "서비스 이용 기록, 커뮤니티, 원격 접속, 암호화 정보, 휴대폰 알림의 수집 항목과 보관 기간 추가, AI 대화는 회사 서버로 수집하지 않음을 명시(제2조), 탈퇴 후 처리(제3조)"
+          ],
+          "sha256": "cf8132716334948ad86052e6911d8ffc7836e2d1fb8d1be6d247e80c89d6dc27",
+          "json": "/privacy/0.6.json",
+          "page": "/privacy/0.6/"
         }
       ]
     },
@@ -162,7 +188,7 @@
       "required": true,
       "withdrawable": true,
       "reconsentOnChange": true,
-      "current": "0.3",
+      "current": "0.5",
       "currentStatus": "draft",
       "upcoming": null,
       "versions": [
@@ -204,6 +230,19 @@
           "sha256": "5c8fa78459d702faac078971612882e4dbb999caa9bd7144d7d996eccc5569f5",
           "json": "/consents/privacy/0.3.json",
           "page": "/consents/privacy/0.3/"
+        },
+        {
+          "version": "0.5",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "실제 수집 항목에 맞춰 약관 동의 기록, 서비스 이용 기록, 암호화 정보, 원격 접속, 커뮤니티, 휴대폰 알림 추가. 수집하지 않는 정보에 잔고·주문 내역·AI 대화 추가"
+          ],
+          "sha256": "793f6d26e8e04a2a88a1a68624689177da69d662abb99d82eeb90023308834b6",
+          "json": "/consents/privacy/0.5.json",
+          "page": "/consents/privacy/0.5/"
         }
       ]
     },
@@ -215,7 +254,7 @@
       "withdrawable": true,
       "reconsentOnChange": true,
       "renoticeMonths": 24,
-      "current": "0.1",
+      "current": "0.3",
       "currentStatus": "draft",
       "upcoming": null,
       "versions": [
@@ -231,6 +270,69 @@
           "sha256": "7771db67bd48eaa72b04629dd2074983a4b2e3b96d68c89621ef60fb33608173",
           "json": "/consents/marketing/0.1.json",
           "page": "/consents/marketing/0.1/"
+        },
+        {
+          "version": "0.3",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "수신 동의를 철회하는 방법을 실제 가능한 방법으로 정리(제4항)"
+          ],
+          "sha256": "6fe817fbd744abcf4e6ca23e605f09bd81c50a35103ca0f5982a77202d46787a",
+          "json": "/consents/marketing/0.3.json",
+          "page": "/consents/marketing/0.3/"
+        }
+      ]
+    },
+    "community-policy": {
+      "kind": "policy",
+      "title": "Gformance 커뮤니티 운영정책",
+      "path": "/community/",
+      "consentRequired": false,
+      "current": "0.4",
+      "currentStatus": "draft",
+      "upcoming": null,
+      "versions": [
+        {
+          "version": "0.1",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "임시 약관"
+          ],
+          "sha256": "6f8f0722590b095df02f76b4e17617e31ff477b6b46ab60c6e26c41eeaa5f2af",
+          "json": "/community/0.1.json",
+          "page": "/community/0.1/"
+        },
+        {
+          "version": "0.2",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "이용약관 0.6 조 번호 변경 반영: 이용 제한 근거 이용약관 제28조 → 제29조 (제20조)"
+          ],
+          "sha256": "dfcd11dde67c14436b7fb32efc723080383a86cde0d0f007e462b13f284e2516",
+          "json": "/community/0.2.json",
+          "page": "/community/0.2/"
+        },
+        {
+          "version": "0.4",
+          "draft": true,
+          "announcedAt": null,
+          "effectiveAt": null,
+          "material": false,
+          "changeSummary": [
+            "비밀글(제15조), AI로 쓴 글의 책임(제4조), 투자와 관계없는 글(제9조), 가상자산(제5조, 제12조), 신고 처리에 삭제 추가(제16조)"
+          ],
+          "sha256": "20a95a19195c758620b36e674559c8f3b35c483c4886ee16b39a4318ad67ddfa",
+          "json": "/community/0.4.json",
+          "page": "/community/0.4/"
         }
       ]
     }

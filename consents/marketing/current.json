@@ -1,14 +1,14 @@
 {
   "id": "marketing-consent",
   "kind": "consent",
-  "version": "0.1",
+  "version": "0.3",
   "draft": true,
   "title": "마케팅 정보 수신 동의",
   "announcedAt": null,
   "effectiveAt": null,
   "material": false,
   "changeSummary": [
-    "임시 약관"
+    "수신 동의를 철회하는 방법을 실제 가능한 방법으로 정리(제4항)"
   ],
   "meta": {
     "required": false,
@@ -17,7 +17,7 @@
     "renoticeMonths": 24
   },
   "content": {
-    "intro": "Run:on(이하 \"회사\")는 GFORMANCE(Golden Performance)의 새로운 기능, 이벤트 및 혜택 정보를 안내하기 위하여 아래와 같이 개인정보를 이용하고 광고성 정보를 전송합니다. 이 동의는 선택 사항입니다.",
+    "intro": "Run:on(이하 \"회사\")는 Gformance(Golden Performance)의 새로운 기능, 이벤트 및 혜택 정보를 안내하기 위하여 아래와 같이 개인정보를 이용하고 광고성 정보를 전송합니다. 이 동의는 선택 사항입니다.",
     "chapters": [
       {
         "title": "",
@@ -78,7 +78,6 @@
               {
                 "text": "회원은 언제든지 다음 방법으로 수신 동의를 철회할 수 있습니다.",
                 "items": [
-                  "서비스 내 계정 설정 화면에서 수신 설정 변경",
                   "수신한 이메일 하단의 수신 거부 링크",
                   "고객 문의(info@runon.io)"
                 ]

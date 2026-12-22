@@ -278,6 +278,58 @@ th {
   font-weight: 700;
 }
 
+/* 좁은 화면: 약관 표의 한 행을 카드 하나로 (앱 약관 창과 같은 모양) */
+@media (max-width: 560px) {
+  table.stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  table.stack,
+  table.stack tbody,
+  table.stack tr,
+  table.stack td {
+    display: block;
+  }
+
+  table.stack tr {
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  table.stack td {
+    border: 0;
+    padding: 8px 12px;
+  }
+
+  table.stack td:first-child {
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+  }
+
+  table.stack td:not(:first-child)::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--text-sub);
+    font-size: 12px;
+  }
+
+  table.history {
+    min-width: 620px;
+  }
+}
+
+/* 버전 · 상태 · 시행일이 글자 중간에서 끊기지 않게 */
+table.history th,
+table.history td:nth-child(-n + 3) {
+  white-space: nowrap;
+}
+
 table.history td ul {
   margin: 0 0 4px;
   padding-left: 18px;

@@ -1,6 +1,6 @@
 # policy.gformance.com
 
-GFORMANCE 서비스의 약관·정책 문서를 게시하는 GitHub Pages 사이트입니다.
+Gformance 서비스의 약관·정책 문서를 게시하는 GitHub Pages 사이트입니다.
 
 - 사이트: https://policy.gformance.com
 - 이 저장소에는 **게시용 결과물(HTML·CSS·JSON)만** 있습니다.
@@ -15,6 +15,7 @@ GFORMANCE 서비스의 약관·정책 문서를 게시하는 GitHub Pages 사이
 | 개인정보처리방침 | `/privacy/` | 방침 (동의 대상 아님, 상시 공개) |
 | 개인정보 수집·이용 동의 | `/consents/privacy/` | 동의서 (필수) |
 | 마케팅 정보 수신 동의 | `/consents/marketing/` | 동의서 (선택) |
+| 커뮤니티 운영정책 | `/community/` | 방침 (동의 대상 아님) |
 
 ## 구조
 
@@ -45,7 +46,7 @@ CNAME                       policy.gformance.com
 | 개정 | `1.1`, `1.2` … | 새 버전 파일로 추가 |
 
 정식 버전이 게시되면 임시 약관(0.x)은 사이트 페이지에서 빠지고, 원문 파일만 기록으로 남습니다.
-현재 모든 문서는 **임시 약관 0.1** 입니다.
+현재 모든 문서는 **임시 약관(0.x)** 입니다.
 
 ## 내용 수정 방법
 
